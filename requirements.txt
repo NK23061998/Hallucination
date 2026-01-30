@@ -1,0 +1,37 @@
+# Requirements for Hallucination Code Examples
+# Supporting "Hallucinations in Large Language Models" Report
+
+# Core dependencies
+numpy>=1.21.0
+
+# For production RAG implementations (optional - upgrade from simplified versions)
+# sentence-transformers>=2.2.0  # Neural embeddings
+# faiss-cpu>=1.7.0              # Vector similarity search
+# pinecone-client>=2.0.0        # Vector database
+# chromadb>=0.3.0               # Alternative vector DB
+
+# For production NLI models (optional)
+# transformers>=4.25.0          # HuggingFace models
+# torch>=1.13.0                 # PyTorch backend
+
+# For advanced text processing (optional)
+# spacy>=3.4.0                  # NER, dependency parsing
+# nltk>=3.8                     # Natural language toolkit
+
+# For API integrations (optional)
+# openai>=1.0.0                 # OpenAI API
+# anthropic>=0.5.0              # Anthropic Claude API
+# cohere>=4.0.0                 # Cohere API
+
+# For evaluation and visualization (optional)
+# scikit-learn>=1.2.0           # Evaluation metrics
+# matplotlib>=3.6.0             # Plotting
+# pandas>=1.5.0                 # Data analysis
+
+# Development tools (optional)
+# pytest>=7.2.0                 # Testing
+# black>=23.0.0                 # Code formatting
+# flake8>=6.0.0                 # Linting
+
+# Note: The simplified examples only require numpy
+# Other packages are for production-grade implementations
